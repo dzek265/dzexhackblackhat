@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Hacked Simulation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        background: black;
+        color: white;
+        font-family: monospace;
+        text-align: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    .stars {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+        animation: moveStars 60s linear infinite;
+        z-index: -1;
+    }
+
+    @keyframes moveStars {
+        from { background-position: 0 0; }
+        to { background-position: -10000px 5000px; }
+    }
+
+    .logo {
+        margin-top: 50px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    .logo img {
+        width: 200px;
+        border-radius: 50%;
+    }
+
+    .text {
+        margin-top: 20px;
+        padding: 0 20px;
+        font-size: 18px;
+        animation: fadeIn 4s ease-in-out;
+    }
+
+    .red {
+        color: #ff0000;
+    }
+
+    @keyframes fadeIn {
+        0% { opacity: 0; transform: scale(0.9); }
+        100% { opacity: 1; transform: scale(1); }
+    }
+
+    .blink {
+        animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+        0%, 50%, 100% { opacity: 1; }
+        25%, 75% { opacity: 0; }
+    }
+</style>
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="logo">
+        <img src="ka.png" alt="Logo Hacker">
+    </div>
+
+    <h2 class="red blink">HACKED BY Dzex</h2>
+    <p class="red">GANDRUNGMANGU BLACK HAT</p>
+
+    <div class="text">
+        meretas tidak di ajarkan di sekolah jika anda menjadi peretas itu kehoki-an anda,
+        tetapi jika anda tidak menjadi peretas maka anda yang akan saya retas
+        <br><br>
+        <span class="red">bukan dzex yang berbahaya tapi kamu yang membuat dia berbahaya</span>
+    </div>
+</body>
+</html>
